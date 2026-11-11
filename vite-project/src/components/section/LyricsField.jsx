@@ -1,3 +1,5 @@
+import './LyricsField.css';
+
 function LyricsField(){
     const lines = [
         [
@@ -20,10 +22,10 @@ function LyricsField(){
         <div>
             <div className="LyricsPreview">
               {lines.map((line, x) => (
-                <div key={x}>
+                <div key={x} className="line">
                     {line.map((word,i) => (
-                        <span key={i}>
-                            <span>{word.chord}</span>
+                        <span key={i} className="word">
+                            <span className="chords">{word.chord}</span>
                             <span>{word.text}</span>
                         </span>
                     ))}
