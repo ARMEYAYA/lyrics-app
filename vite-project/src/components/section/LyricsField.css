@@ -1,26 +1,32 @@
 .LyricsPreview{
     background-color: #e5e5e6;
-    width: 100%;
+    width: 90vh;
     margin-left: 15px;
-    padding: 12px;
+    padding: 12px 40px;
     border-radius: 8px;
 
     display: flex;
     flex-direction: column;
+    align-items: START;
 }
 .line {
-  display: flex;
+  display: flex;    
   flex-direction: row;
   align-items: center;
   margin-right: 5px;
-  gap: 8px;
+  gap: 7px;
 }
 .word {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: start;
   margin-right: 5px;
 }
 .chords{
     min-height: 1.2em;
+    font-size: 17px;
+}
+.text{
+    min-height: 1.2em;
+    font-size: 17px;
 }

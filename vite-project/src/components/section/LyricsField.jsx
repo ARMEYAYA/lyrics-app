@@ -8,6 +8,7 @@ function LyricsField(){
             { chord: "",  text: "how" },
             { chord: "D", text: "sweet" },
             { chord: "",  text: "sound" },
+            { chord: "D", text: "" },
         ],
         [
             { chord: "G", text: "That" },
@@ -26,14 +27,11 @@ function LyricsField(){
                     {line.map((word,i) => (
                         <span key={i} className="word">
                             <span className="chords">{word.chord}</span>
-                            <span>{word.text}</span>
+                            <span className="text">{word.text}</span>
                         </span>
                     ))}
                 </div>
               ))}
-            </div>
-            <div className="InputField">
-
             </div>
         </div>
     );
