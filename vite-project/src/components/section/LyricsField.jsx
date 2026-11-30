@@ -3,20 +3,20 @@ import './LyricsField.css';
 function LyricsField(){
     const lines = [
         [
-            { chord: "G", text: "Amazing" },
-            { chord: "C", text: "grace" },
-            { chord: "D",  text: "how" },
-            { chord: "G", text: "sweet" },
-            { chord: "C",  text: "sound" },
-            { chord: "D", text: "" },
+            { chord: "A", text: "Amazing" },
+            { chord: "D", text: "grace" },
+            { chord: "E",  text: "how" },
+            { chord: "A", text: "sweet" },
+            { chord: "D",  text: "sound" },
+            { chord: "E", text: "" },
         ],
         [
-            { chord: "a", text: "That" },
-            { chord: "d",  text: "saved" },
-            { chord: "e",  text: "a" },
-            { chord: "f", text: "wretch" },
-            { chord: "g",  text: "like" },
-            { chord: "a",  text: "me" },
+            { chord: "", text: "That" },
+            { chord: "",  text: "saved" },
+            { chord: "",  text: "a" },
+            { chord: "", text: "wretch" },
+            { chord: "",  text: "like" },
+            { chord: "",  text: "me" },
             { chord: "",  text: "me" },
         ],
     ];
@@ -25,11 +25,13 @@ function LyricsField(){
             <div className="LyricsPreview">
               {lines.map((line, x) => (
                 <div key={x} className="line">
+                    
+                        <button className="first-chordBtn">+</button>
+
                     {line.map((word,i) => (
-                        <fragment key={i}>
-                            <span className="chordSlot">
-                                <button className="chordBtn">+</button>
-                            </span>
+                        <fragment key={i}>  
+                            
+
                             <span key={i} className="word">
                                 {word.chord ? (<span className="chord">{word.chord}</span>
                                 ) : (<button className="chordBtn">+</button>) }

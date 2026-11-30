@@ -14,7 +14,7 @@
   flex-direction: row;
   align-items: center;
   margin-right: 5px;
-  gap: 7px;
+  
 }
 .word {
   display: flex;
@@ -22,9 +22,9 @@
   align-items: start;
   margin-right: 5px;
 }
-.chords{
+.chord{
     min-height: 1.2em;
-    font-size: 17px;
+    font-size: 14px;
 }
 .text{
     min-height: 1.2em;
@@ -33,8 +33,32 @@
 .chordBtn{
   background-color: #e5e5e6;
   border: none;
-  font-size: 24px;
+  font-size: 20px;
   cursor: pointer;
+  padding: 0;
+
+  opacity: 0;
+  width: 0;
+}
+.chordBtn:hover{
+  opacity: 1;
+  width: 22px;
+}
+.first-chordBtn{
+  background-color: #e5e5e6;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 5px;
+  margin-bottom: 25px;
+
+  opacity: 0;
+  width: 0;
+}
+.first-chordBtn:hover{
+  opacity: 1;
+  width: 22px;
 }
 fragment{
   display: flex;
