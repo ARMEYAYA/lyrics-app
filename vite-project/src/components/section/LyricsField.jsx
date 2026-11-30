@@ -5,17 +5,18 @@ function LyricsField(){
         [
             { chord: "G", text: "Amazing" },
             { chord: "C", text: "grace" },
-            { chord: "",  text: "how" },
-            { chord: "D", text: "sweet" },
-            { chord: "",  text: "sound" },
+            { chord: "D",  text: "how" },
+            { chord: "G", text: "sweet" },
+            { chord: "C",  text: "sound" },
             { chord: "D", text: "" },
         ],
         [
-            { chord: "G", text: "That" },
-            { chord: "",  text: "saved" },
-            { chord: "",  text: "a" },
-            { chord: "D", text: "wretch" },
-            { chord: "",  text: "like" },
+            { chord: "a", text: "That" },
+            { chord: "d",  text: "saved" },
+            { chord: "e",  text: "a" },
+            { chord: "f", text: "wretch" },
+            { chord: "g",  text: "like" },
+            { chord: "a",  text: "me" },
             { chord: "",  text: "me" },
         ],
     ];
@@ -25,12 +26,18 @@ function LyricsField(){
               {lines.map((line, x) => (
                 <div key={x} className="line">
                     {line.map((word,i) => (
-                        <span key={i} className="word">
-                            {word.chord ? (<span className="chord">{word.chord}</span>
-                            ) : (<button className="chordBtn">+</button>) }
+                        <fragment key={i}>
+                            <span key={i} className="word">
+                                {word.chord ? (<span className="chord">{word.chord}</span>
+                                ) : (<button className="chordBtn">+</button>) }
 
-                            <span className="text">{word.text}</span>
-                        </span>
+                                <span className="text">{word.text}</span>
+                            </span>
+
+                            <span className="chordSlot">
+                                <button className="chordBtn">+</button>
+                            </span>
+                        </fragment>
                     ))}
                 </div>
               ))}

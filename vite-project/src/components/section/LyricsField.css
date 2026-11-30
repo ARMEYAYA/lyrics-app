@@ -33,6 +33,12 @@
 .chordBtn{
   background-color: #e5e5e6;
   border: none;
-  font-size: 17px;
+  font-size: 24px;
   cursor: pointer;
+}
+fragment{
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  margin-right: 5px;
 }
