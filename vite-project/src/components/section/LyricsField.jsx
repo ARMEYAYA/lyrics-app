@@ -27,6 +27,9 @@ function LyricsField(){
                 <div key={x} className="line">
                     {line.map((word,i) => (
                         <fragment key={i}>
+                            <span className="chordSlot">
+                                <button className="chordBtn">+</button>
+                            </span>
                             <span key={i} className="word">
                                 {word.chord ? (<span className="chord">{word.chord}</span>
                                 ) : (<button className="chordBtn">+</button>) }
