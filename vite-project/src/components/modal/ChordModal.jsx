@@ -1,3 +1,5 @@
+import './ChordModal.css'
+
 function ChordModal({ isOpen, onClose }) {
     if (!isOpen) return null;
 
