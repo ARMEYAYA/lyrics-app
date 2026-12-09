@@ -1,8 +1,7 @@
-import { useState } from "react";
 
 import NavBar from "../components/common/NavBar";
 import LyricsField from "../components/section/LyricsField";
-import ChordModal from "../components/modal/ChordModal"
+
 
 import './AddSongPage.css';
 

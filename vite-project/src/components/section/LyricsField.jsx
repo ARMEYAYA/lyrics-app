@@ -58,7 +58,7 @@ function LyricsField(){
               ))}
             </div>
 
-            {isOpen && <ChordModal />}
+            <ChordModal isOpen = {isOpen} onClose={closeModal}/>
         </div>
 
 
