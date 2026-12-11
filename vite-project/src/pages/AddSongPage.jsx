@@ -1,6 +1,7 @@
 
 import NavBar from "../components/common/NavBar";
-import LyricsField from "../components/section/LyricsField";
+import LyricsField from "../components/section/LyricsField.jsx";
+import LyricsInput from "../components/section/LyricsInput.jsx";
 
 
 import './AddSongPage.css';
@@ -56,6 +57,10 @@ function AddSongPage(){
 
                 <div className="lyricsSection">
                     <LyricsField></LyricsField>
+                </div>
+
+                <div className="lyricsInput">
+                    <LyricsInput></LyricsInput>
                 </div>
             </div>
 
