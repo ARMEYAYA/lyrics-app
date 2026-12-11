@@ -7,7 +7,7 @@ body{
     margin-top: 30px;
     width: 88%;
 }
-input{
+input, select{
     border-radius: 7px;
     border: none;
     outline: none;
@@ -17,9 +17,17 @@ input{
     padding-left: 10px;
 }
 
+
 input:hover,
 input:focus{
     box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
     -webkit-box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
     -moz-box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
 }
+
+select:hover,
+select:focus{
+    box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
+    -webkit-box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
+    -moz-box-shadow: 0px 0px 4px 3px rgba(143,143,143,0.75);
+}   
