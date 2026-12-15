@@ -5,31 +5,13 @@ import ChordModal from "../modal/ChordModal"
 import './LyricsField.css';
 
 
-function LyricsField(){
+function LyricsField({lines}){
 
     const [isOpen, setIsOpen] = useState(false);
     const openModal = () => setIsOpen(true)
     const closeModal = () => setIsOpen(false)
 
-    const lines = [
-        [
-            { chord: "A", text: "Amazing" },
-            { chord: "D", text: "grace" },
-            { chord: "E",  text: "" },
-            { chord: "A", text: "sweet" },
-            { chord: "D",  text: "" },
-            { chord: "E", text: "" },
-        ],
-        [
-            { chord: "", text: "That" },
-            { chord: "",  text: "saved" },
-            { chord: "",  text: "a" },
-            { chord: "", text: "wretch" },
-            { chord: "",  text: "like" },
-            { chord: "",  text: "me" },
-            { chord: "A",  text: "" },
-        ],
-    ];
+
     return(
         <div>
             <div className="LyricsPreview">

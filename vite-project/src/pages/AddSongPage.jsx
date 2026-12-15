@@ -1,13 +1,22 @@
+import { useState } from "react";
 
 import NavBar from "../components/common/NavBar";
 import LyricsField from "../components/section/LyricsField.jsx";
-import LyricsInput from "../components/section/LyricsInput.jsx";
+import LyricsInput from "../components/section/lyricsInput.jsx";
 
+import parseLyrics from "../utils/parseLyrics";
 
 import './AddSongPage.css';
 
 
 function AddSongPage(){
+
+        const [lyrics, setLyrics] = useState("");
+        const handleSetLyrics = (e) => {
+            setLyrics(e.target.value);
+        };
+        
+        const lines = parseLyrics(lyrics);
 
     return(
         <>
@@ -56,11 +65,11 @@ function AddSongPage(){
                 </div>
 
                 <div className="lyricsSection">
-                    <LyricsField></LyricsField>
+                    <LyricsField lines={lines}></LyricsField>
                 </div>
 
                 <div className="lyricsInput">
-                    <LyricsInput></LyricsInput>
+                    <LyricsInput lyrics={lyrics} setLyrics={handleSetLyrics}></LyricsInput>
                 </div>
             </div>
 
